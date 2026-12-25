@@ -1,0 +1,17 @@
+{
+  "appId": "com.morrisons.modstore",
+  "appName": "MORRISONS MOD STORE",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#000000",
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#000000",
+      "launchShowDuration": 1200
+    }
+  }
+}

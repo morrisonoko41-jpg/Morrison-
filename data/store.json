@@ -1,0 +1,693 @@
+{
+  "adminClaimed": false,
+  "users": [
+    {
+      "id": "dev-kuro",
+      "username": "kuro_builds",
+      "displayName": "Kuro Interactive",
+      "email": "kuro@example.invalid",
+      "role": "user",
+      "avatarUrl": "/src/assets/images/icon_apex_racer_1798195506757.jpg",
+      "bio": "Independent Android racing and arcade developer publishing performance-tuned builds.",
+      "isVerifiedDeveloper": true,
+      "isSuspended": false,
+      "createdAt": "2026-08-27T10:49:40.217Z",
+      "passwordHash": "locked:4c9358252f661455894ff465e3e91a0f46e549bed3364c66a70f88f2bee6920a"
+    },
+    {
+      "id": "dev-voss",
+      "username": "voss_audio",
+      "displayName": "Voss Labs",
+      "email": "voss@example.invalid",
+      "role": "user",
+      "avatarUrl": "/src/assets/images/icon_audio_eq_1798195509735.jpg",
+      "bio": "Audio DSP utilities, camera editors, and ad-free Android personalization tools.",
+      "isVerifiedDeveloper": true,
+      "isSuspended": false,
+      "createdAt": "2026-09-21T10:49:40.217Z",
+      "passwordHash": "locked:4c9358252f661455894ff465e3e91a0f46e549bed3364c66a70f88f2bee6920a"
+    },
+    {
+      "id": "dev-nord",
+      "username": "nord_mods",
+      "displayName": "Nordic Mobile",
+      "email": "nord@example.invalid",
+      "role": "user",
+      "avatarUrl": "/src/assets/images/icon_vault_launcher_1798195509129.jpg",
+      "bio": "Minimalist Android launchers, open study tools, and lightweight social wrappers.",
+      "isVerifiedDeveloper": true,
+      "isSuspended": false,
+      "createdAt": "2026-10-26T10:49:40.217Z",
+      "passwordHash": "locked:4c9358252f661455894ff465e3e91a0f46e549bed3364c66a70f88f2bee6920a"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-games",
+      "name": "Games",
+      "slug": "games",
+      "group": "games",
+      "description": "Action, racing, strategy, and modified Android games."
+    },
+    {
+      "id": "cat-mods",
+      "name": "Modified Applications",
+      "slug": "modified-applications",
+      "group": "apps",
+      "description": "Feature-extended builds and community editions."
+    },
+    {
+      "id": "cat-social",
+      "name": "Social Media",
+      "slug": "social-media",
+      "group": "apps",
+      "description": "Lightweight messaging, feeds, and community clients."
+    },
+    {
+      "id": "cat-entertainment",
+      "name": "Entertainment",
+      "slug": "entertainment",
+      "group": "apps",
+      "description": "Audio, video, streaming, and media players."
+    },
+    {
+      "id": "cat-productivity",
+      "name": "Productivity",
+      "slug": "productivity",
+      "group": "apps",
+      "description": "Notes, file managers, automation, and focus tools."
+    },
+    {
+      "id": "cat-tools",
+      "name": "Tools",
+      "slug": "tools",
+      "group": "apps",
+      "description": "Diagnostics, APK utilities, and system tuning."
+    },
+    {
+      "id": "cat-education",
+      "name": "Education",
+      "slug": "education",
+      "group": "apps",
+      "description": "Reference guides, offline libraries, and study apps."
+    },
+    {
+      "id": "cat-personalisation",
+      "name": "Personalisation",
+      "slug": "personalisation",
+      "group": "apps",
+      "description": "Launchers, icon packs, dark themes, and widgets."
+    }
+  ],
+  "apps": [
+    {
+      "id": "app-apex-drift",
+      "name": "Apex Drift Horizon",
+      "packageName": "com.kuro.apexdrift",
+      "developerName": "Kuro Interactive",
+      "uploaderId": "dev-kuro",
+      "uploaderUsername": "kuro_builds",
+      "uploaderVerified": true,
+      "categorySlug": "games",
+      "categoryName": "Games",
+      "group": "games",
+      "version": "3.4.2",
+      "versionCode": 342,
+      "previousVersion": "3.3.0",
+      "changelog": "Added 120Hz frame pacing mode, reduced shader stutter on mid-range SoCs, and refined drift tire physics.",
+      "description": "High-frame-rate street racing built for Android OLED displays. Includes unlocked offline championship tracks, custom telemetry overlay, zero ads, and full Bluetooth controller mapping.",
+      "iconUrl": "/src/assets/images/icon_apex_racer_1798195506757.jpg",
+      "screenshotUrls": [
+        "/src/assets/images/hero_featured_game_1798195507967.jpg"
+      ],
+      "apkSizeBytes": 562,
+      "apkOriginalName": "com.kuro.apexdrift-v3.4.2.apk",
+      "sha256": "e388cb30fbe920f5eb5e22ff27f8280207afc8bf2af346c49e842dfd452d3405",
+      "status": "approved",
+      "isFeatured": true,
+      "downloadsCount": 48211,
+      "ratingAverage": 4.8,
+      "ratingCount": 3,
+      "minAndroid": "Android 10+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "e388cb30fbe920f5eb5e22ff27f8280207afc8bf2af346c49e842dfd452d3405",
+        "fileSizeBytes": 562,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.218Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-21T10:49:40.217Z",
+      "updatedAt": "2026-12-22T10:49:40.217Z",
+      "approvedAt": "2026-12-22T10:49:40.217Z",
+      "apkStoragePath": "app-apex-drift-v3.4.2.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-nightfall-tactics",
+      "name": "Nightfall Ops",
+      "packageName": "com.kuro.nightfall",
+      "developerName": "Kuro Interactive",
+      "uploaderId": "dev-kuro",
+      "uploaderUsername": "kuro_builds",
+      "uploaderVerified": true,
+      "categorySlug": "games",
+      "categoryName": "Games",
+      "group": "games",
+      "version": "2.1.0",
+      "versionCode": 210,
+      "description": "Squad-based tactical operations with clean HUD controls, offline skirmish campaigns, custom FOV slider, and battery-saver rendering profile.",
+      "iconUrl": "/src/assets/images/icon_nightfall_ops_1798195508126.jpg",
+      "screenshotUrls": [
+        "/src/assets/images/hero_featured_game_1798195507967.jpg"
+      ],
+      "apkSizeBytes": 557,
+      "apkOriginalName": "com.kuro.nightfall-v2.1.0.apk",
+      "sha256": "54e94b28245c76e42dee084e2a31b10a549220fd0e34b644a5527d163cb226ea",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 31840,
+      "ratingAverage": 4.7,
+      "ratingCount": 2,
+      "minAndroid": "Android 11+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "54e94b28245c76e42dee084e2a31b10a549220fd0e34b644a5527d163cb226ea",
+        "fileSizeBytes": 557,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.219Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-16T10:49:40.217Z",
+      "updatedAt": "2026-12-17T10:49:40.217Z",
+      "approvedAt": "2026-12-17T10:49:40.217Z",
+      "apkStoragePath": "app-nightfall-tactics-v2.1.0.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-prism-raw",
+      "name": "Prism RAW Studio",
+      "packageName": "com.voss.prismraw",
+      "developerName": "Voss Labs",
+      "uploaderId": "dev-voss",
+      "uploaderUsername": "voss_audio",
+      "uploaderVerified": true,
+      "categorySlug": "modified-applications",
+      "categoryName": "Modified Applications",
+      "group": "apps",
+      "version": "4.8.1",
+      "versionCode": 481,
+      "previousVersion": "4.7.4",
+      "changelog": "Improved DNG denoising pipeline and unlocked 16-bit LUT batch export without watermark.",
+      "description": "Pro-grade mobile photo editing and film color grading without watermarks or locked export tiers. Supports DNG RAW development, curves, and custom LUT imports.",
+      "iconUrl": "/src/assets/images/icon_prism_studio_1798195507303.jpg",
+      "screenshotUrls": [
+        "/src/assets/images/hero_featured_game_1798195507967.jpg"
+      ],
+      "apkSizeBytes": 557,
+      "apkOriginalName": "com.voss.prismraw-v4.8.1.apk",
+      "sha256": "5cb71218e1ae7141d34fe1d614952477455926336c4b467ab70f9e5223345c23",
+      "status": "approved",
+      "isFeatured": true,
+      "downloadsCount": 54920,
+      "ratingAverage": 4.9,
+      "ratingCount": 2,
+      "minAndroid": "Android 10+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "5cb71218e1ae7141d34fe1d614952477455926336c4b467ab70f9e5223345c23",
+        "fileSizeBytes": 557,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.219Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-23T10:49:40.217Z",
+      "updatedAt": "2026-12-24T10:49:40.217Z",
+      "approvedAt": "2026-12-24T10:49:40.217Z",
+      "apkStoragePath": "app-prism-raw-v4.8.1.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-vault-launcher",
+      "name": "Vault OS Launcher",
+      "packageName": "com.nord.vaultlauncher",
+      "developerName": "Nordic Mobile",
+      "uploaderId": "dev-nord",
+      "uploaderUsername": "nord_mods",
+      "uploaderVerified": true,
+      "categorySlug": "personalisation",
+      "categoryName": "Personalisation",
+      "group": "apps",
+      "version": "5.2.0",
+      "versionCode": 520,
+      "previousVersion": "5.1.2",
+      "changelog": "True AMOLED pure black drawer, custom icon masking, and gesture lock.",
+      "description": "Ultra-lightweight pure black launcher engineered for AMOLED screens. Zero telemetry, adaptive icon packs, vertical app drawer, and smooth 120Hz gesture navigation.",
+      "iconUrl": "/src/assets/images/icon_vault_launcher_1798195509129.jpg",
+      "screenshotUrls": [
+        "/src/assets/images/hero_featured_game_1798195507967.jpg"
+      ],
+      "apkSizeBytes": 573,
+      "apkOriginalName": "com.nord.vaultlauncher-v5.2.0.apk",
+      "sha256": "6a9c7055330163a523b1599e38c90744237b574636a76289ef06b9b02c6a8b89",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 27430,
+      "ratingAverage": 4.6,
+      "ratingCount": 1,
+      "minAndroid": "Android 9+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "6a9c7055330163a523b1599e38c90744237b574636a76289ef06b9b02c6a8b89",
+        "fileSizeBytes": 573,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.220Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-19T10:49:40.217Z",
+      "updatedAt": "2026-12-20T10:49:40.217Z",
+      "approvedAt": "2026-12-20T10:49:40.217Z",
+      "apkStoragePath": "app-vault-launcher-v5.2.0.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-voss-eq",
+      "name": "Voss 32-Band Audio EQ",
+      "packageName": "com.voss.audioeq",
+      "developerName": "Voss Labs",
+      "uploaderId": "dev-voss",
+      "uploaderUsername": "voss_audio",
+      "uploaderVerified": true,
+      "categorySlug": "entertainment",
+      "categoryName": "Entertainment",
+      "group": "apps",
+      "version": "1.9.3",
+      "versionCode": 193,
+      "description": "System-wide parametric audio equalizer with Bluetooth codec readout, bass boost limiter, and lossless FLAC playback presets.",
+      "iconUrl": "/src/assets/images/icon_audio_eq_1798195509735.jpg",
+      "screenshotUrls": [
+        "/src/assets/images/hero_featured_game_1798195507967.jpg"
+      ],
+      "apkSizeBytes": 559,
+      "apkOriginalName": "com.voss.audioeq-v1.9.3.apk",
+      "sha256": "d4d046c3cd32b874ad0f355b7cc434e1c91c288dcb0ea0b26f50957d02e38dfc",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 19650,
+      "ratingAverage": 4.7,
+      "ratingCount": 1,
+      "minAndroid": "Android 10+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "d4d046c3cd32b874ad0f355b7cc434e1c91c288dcb0ea0b26f50957d02e38dfc",
+        "fileSizeBytes": 559,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.220Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-14T10:49:40.217Z",
+      "updatedAt": "2026-12-15T10:49:40.217Z",
+      "approvedAt": "2026-12-15T10:49:40.217Z",
+      "apkStoragePath": "app-voss-eq-v1.9.3.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-monolith-tools",
+      "name": "APK Inspector Suite",
+      "packageName": "com.voss.apkinspector",
+      "developerName": "Voss Labs",
+      "uploaderId": "dev-voss",
+      "uploaderUsername": "voss_audio",
+      "uploaderVerified": true,
+      "categorySlug": "tools",
+      "categoryName": "Tools",
+      "group": "apps",
+      "version": "2.0.4",
+      "versionCode": 204,
+      "description": "Inspect package permissions, verify SHA-256 checksums, view signing certificates, and check split APK compatibility right on your Android phone.",
+      "iconUrl": "/src/assets/images/icon_audio_eq_1798195509735.jpg",
+      "screenshotUrls": [],
+      "apkSizeBytes": 572,
+      "apkOriginalName": "com.voss.apkinspector-v2.0.4.apk",
+      "sha256": "57ab2a8967e323f476004aa683125450763ad477a53e8b8333ce46059aa368b5",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 15820,
+      "ratingAverage": 4.8,
+      "ratingCount": 1,
+      "minAndroid": "Android 8.1+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "57ab2a8967e323f476004aa683125450763ad477a53e8b8333ce46059aa368b5",
+        "fileSizeBytes": 572,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.221Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-11T10:49:40.217Z",
+      "updatedAt": "2026-12-12T10:49:40.217Z",
+      "approvedAt": "2026-12-12T10:49:40.217Z",
+      "apkStoragePath": "app-monolith-tools-v2.0.4.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-lite-feed",
+      "name": "ClearFeed Social Lite",
+      "packageName": "com.nord.clearfeed",
+      "developerName": "Nordic Mobile",
+      "uploaderId": "dev-nord",
+      "uploaderUsername": "nord_mods",
+      "uploaderVerified": true,
+      "categorySlug": "social-media",
+      "categoryName": "Social Media",
+      "group": "apps",
+      "version": "3.1.1",
+      "versionCode": 311,
+      "description": "Fast chronological social client stripping algorithmic bloat and heavy background trackers. True dark mode, compact data usage, and direct media saving.",
+      "iconUrl": "/src/assets/images/icon_vault_launcher_1798195509129.jpg",
+      "screenshotUrls": [],
+      "apkSizeBytes": 565,
+      "apkOriginalName": "com.nord.clearfeed-v3.1.1.apk",
+      "sha256": "38def61ef5af62a1e2bc971689054be0134b95cad062ec8cab3d640d18d88800",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 22190,
+      "ratingAverage": 4.5,
+      "ratingCount": 1,
+      "minAndroid": "Android 9+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "38def61ef5af62a1e2bc971689054be0134b95cad062ec8cab3d640d18d88800",
+        "fileSizeBytes": 565,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.221Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-18T10:49:40.217Z",
+      "updatedAt": "2026-12-19T10:49:40.217Z",
+      "approvedAt": "2026-12-19T10:49:40.217Z",
+      "apkStoragePath": "app-lite-feed-v3.1.1.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-focus-notes",
+      "name": "Blackboard Notes",
+      "packageName": "com.nord.blackboard",
+      "developerName": "Nordic Mobile",
+      "uploaderId": "dev-nord",
+      "uploaderUsername": "nord_mods",
+      "uploaderVerified": true,
+      "categorySlug": "productivity",
+      "categoryName": "Productivity",
+      "group": "apps",
+      "version": "1.6.0",
+      "versionCode": 160,
+      "description": "Offline-first markdown notebook, habit checklist, and PDF scanner with instant local search and zero cloud subscription requirements.",
+      "iconUrl": "/src/assets/images/icon_prism_studio_1798195507303.jpg",
+      "screenshotUrls": [],
+      "apkSizeBytes": 563,
+      "apkOriginalName": "com.nord.blackboard-v1.6.0.apk",
+      "sha256": "bd45d34987da6a8d6e27873837549e92c8f9636f4c90264638d5cb8eb8d5b0e6",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 13440,
+      "ratingAverage": 4.6,
+      "ratingCount": 0,
+      "minAndroid": "Android 9+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "bd45d34987da6a8d6e27873837549e92c8f9636f4c90264638d5cb8eb8d5b0e6",
+        "fileSizeBytes": 563,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.223Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-09T10:49:40.217Z",
+      "updatedAt": "2026-12-10T10:49:40.217Z",
+      "approvedAt": "2026-12-10T10:49:40.217Z",
+      "apkStoragePath": "app-focus-notes-v1.6.0.apk",
+      "apkStorageZone": "public"
+    },
+    {
+      "id": "app-cs-pocket",
+      "name": "Pocket CS Reference",
+      "packageName": "com.nord.cspocket",
+      "developerName": "Nordic Mobile",
+      "uploaderId": "dev-nord",
+      "uploaderUsername": "nord_mods",
+      "uploaderVerified": true,
+      "categorySlug": "education",
+      "categoryName": "Education",
+      "group": "apps",
+      "version": "2.3.0",
+      "versionCode": 230,
+      "description": "Offline computer science, Android internals, and algorithm handbook featuring syntax-highlighted Kotlin examples and interactive quiz decks.",
+      "iconUrl": "/src/assets/images/icon_nightfall_ops_1798195508126.jpg",
+      "screenshotUrls": [],
+      "apkSizeBytes": 560,
+      "apkOriginalName": "com.nord.cspocket-v2.3.0.apk",
+      "sha256": "bab44b71098e71ed0d3c69aa290a4ffbf13a662a85be6ca3333a1d6846dfb7a9",
+      "status": "approved",
+      "isFeatured": false,
+      "downloadsCount": 9870,
+      "ratingAverage": 4.9,
+      "ratingCount": 0,
+      "minAndroid": "Android 8.0+",
+      "ownershipDeclared": true,
+      "scanReport": {
+        "riskLevel": "low",
+        "sha256": "bab44b71098e71ed0d3c69aa290a4ffbf13a662a85be6ca3333a1d6846dfb7a9",
+        "fileSizeBytes": 560,
+        "isValidZipContainer": true,
+        "hasManifestEntry": true,
+        "hasDexEntry": true,
+        "hasSignatureEntry": true,
+        "findings": [
+          {
+            "code": "VALID_ZIP_HEADER",
+            "severity": "info",
+            "title": "Valid archive container",
+            "detail": "File header matches standard ZIP/APK structure."
+          },
+          {
+            "code": "META_INF_PRESENT",
+            "severity": "info",
+            "title": "META-INF signing metadata present",
+            "detail": "Signing certificate directory detected inside container."
+          }
+        ],
+        "scannedAt": "2026-12-25T10:49:40.224Z",
+        "disclaimer": "Automated static checks and manual moderator review reduce risk but cannot guarantee any APK is completely safe. Always verify the SHA-256 checksum and install at your own discretion."
+      },
+      "createdAt": "2026-12-05T10:49:40.217Z",
+      "updatedAt": "2026-12-06T10:49:40.217Z",
+      "approvedAt": "2026-12-06T10:49:40.217Z",
+      "apkStoragePath": "app-cs-pocket-v2.3.0.apk",
+      "apkStorageZone": "public"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "appId": "app-apex-drift",
+      "userId": "dev-voss",
+      "username": "voss_audio",
+      "userAvatarUrl": "/src/assets/images/icon_audio_eq_1798195509735.jpg",
+      "isVerifiedDeveloper": true,
+      "rating": 5,
+      "comment": "Runs locked at 120fps on Snapdragon 8 Gen 2. Checksum matched right away.",
+      "createdAt": "2026-12-23T10:49:40.217Z"
+    },
+    {
+      "id": "rev-2",
+      "appId": "app-apex-drift",
+      "userId": "dev-nord",
+      "username": "nord_mods",
+      "userAvatarUrl": "/src/assets/images/icon_vault_launcher_1798195509129.jpg",
+      "isVerifiedDeveloper": true,
+      "rating": 5,
+      "comment": "Controller support works flawlessly over Bluetooth with no ads.",
+      "createdAt": "2026-12-22T10:49:40.217Z"
+    },
+    {
+      "id": "rev-3",
+      "appId": "app-apex-drift",
+      "userId": "dev-kuro",
+      "username": "kuro_builds",
+      "userAvatarUrl": "/src/assets/images/icon_apex_racer_1798195506757.jpg",
+      "isVerifiedDeveloper": true,
+      "rating": 4,
+      "comment": "Thanks for the feedback — next patch trims memory footprint on 6 GB devices.",
+      "createdAt": "2026-12-24T10:49:40.217Z"
+    },
+    {
+      "id": "rev-4",
+      "appId": "app-prism-raw",
+      "userId": "dev-nord",
+      "username": "nord_mods",
+      "userAvatarUrl": "/src/assets/images/icon_vault_launcher_1798195509129.jpg",
+      "isVerifiedDeveloper": true,
+      "rating": 5,
+      "comment": "Clean DNG exports with zero watermarks. Fast curves editor.",
+      "createdAt": "2026-12-24T10:49:40.217Z"
+    },
+    {
+      "id": "rev-5",
+      "appId": "app-vault-launcher",
+      "userId": "dev-kuro",
+      "username": "kuro_builds",
+      "userAvatarUrl": "/src/assets/images/icon_apex_racer_1798195506757.jpg",
+      "isVerifiedDeveloper": true,
+      "rating": 5,
+      "comment": "True pure black background looks sharp on AMOLED panels.",
+      "createdAt": "2026-12-21T10:49:40.217Z"
+    }
+  ],
+  "downloads": [],
+  "notifications": [],
+  "reports": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MORRISONS MOD STORE",
+  "description": "Discover. Verify. Download. A free, security-scanned Android APK marketplace featuring verified developers, curated categories, and community reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
